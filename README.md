@@ -2,6 +2,8 @@
 
 Integrated Clinical & Operational Healthcare Intelligence Platform: Data Warehouse with AI-Driven Patient Readmission & Bed Capacity Prediction.
 
+> **Final-jury implementation:** [Open the final-jury directory on GitHub](https://github.com/BitsbyBhargav/Healthcare-Intelligence-Platform/tree/codex/healthline-2/final%20jury) for the Snowflake warehouse, Streamlit application, analytics results and reproduction guide (START_HERE.txt). The instructions below cover the earlier jury submissions.
+
 Jury 2 working scope: **Predictive Patient Risk Mining and Clinical Feature Profiling using Healthcare Data**. Bed-capacity and length-of-stay forecasting remain future work. This is a retrospective academic prototype; readmission inference uses discharge-time variables.
 
 ## Quick start (Windows PowerShell)
